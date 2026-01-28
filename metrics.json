@@ -1,0 +1,8 @@
+{
+    "accuracy": 0.6676392572944297,
+    "precision_macro": 0.6703103970757882,
+    "recall_macro": 0.6593689707372926,
+    "f1_macro": 0.661831923906491,
+    "specificity_macro": 0.9825102666260916,
+    "n_samples": 3770
+}
